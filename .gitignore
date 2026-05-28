@@ -8,3 +8,6 @@ build/
 phishing-detector/venv/ 
 phishing-detector/model/model.pkl 
 *.pkl 
+phishing-detector/venv/ 
+phishing-detector/model/model.pkl 
+*.pkl 
