@@ -1,0 +1,31 @@
+body {
+    background-color: #000000;
+    color: #00ff00;
+    font-family: 'Courier New', monospace;
+}
+
+.title {
+    color: #00ff00;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.result {
+    font-size: 24px;
+    font-weight: bold;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.result.red {
+    background-color: #ff0000;
+    color: #ffffff;
+}
+
+.result.green {
+    background-color: #008000;
+    color: #ffffff;
+}
